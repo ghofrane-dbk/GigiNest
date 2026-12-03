@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+</head>
+<body>
+
+  <header id="home">
+    <nav>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <h1>Welcome to My Portfolio</h1>
+  </header>
+
+  <main>
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="profile.jpg" alt="Portrait photo of me smiling" width="200">
+      <p>
+        Hi! I am a web development student passionate about building clean, accessible, 
+        and user-friendly websites. I enjoy turning ideas into reality using HTML, CSS, 
+        and JavaScript.
+      </p>
+    </section>
+
+    <hr>
+
+    <section id="work">
+      <h2>My Work</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Project Name</th>
+            <th>Description</th>
+            <th>Link</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Personal Blog</td>
+            <td>A simple multi-page blog built with semantic HTML5 tags.</td>
+            <td><a href="https://example.com/blog" target="_blank">View Project</a></td>
+          </tr>
+          <tr>
+            <td>Recipe Book</td>
+            <td>An organized collection of family recipes with ingredient lists and steps.</td>
+            <td><a href="https://example.com/recipes" target="_blank">View Project</a></td>
+          </tr>
+          <tr>
+            <td>Event Registration Page</td>
+            <td>A landing page featuring an interactive sign-up form for a local workshop.</td>
+            <td><a href="https://example.com/event" target="_blank">View Project</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <section id="resume">
+      <h2>Resume</h2>
+      <p>Interested in my background and skills? Download a copy of my CV below:</p>
+      <a href="resume.pdf" download>Download Resume (PDF)</a>
+
+      <h3>Video Introduction</h3>
+      <video width="400" controls>
+        <source src="intro.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <form action="#" method="post">
+        <div>
+          <label for="name">Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <br>
+        <div>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required>
+        </div>
+        <br>
+        <div>
+          <label for="message">Message:</label><br>
+          <textarea id="message" name="message" rows="5" cols="30" required></textarea>
+        </div>
+        <br>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>© 2026 Ghofrane DAABAK. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
