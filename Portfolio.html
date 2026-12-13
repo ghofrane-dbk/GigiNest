@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ghofrane - Bienvenue dans mon monde</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="bar">
+    <a href="index.html" class="logo">
+            <img src="images/icon.png" alt="Icon de Ghofrane">
+        </a>
+    <a href="#formation" data-link="formation">Formation</a>
+    <a href="#experiences" data-link="experiences">Expériences</a>
+    <a href="#projets" data-link="projets">Projets</a>
+    <a href="#a-propos" data-link="a-propos">À propos de moi</a>
+    <a href="#contact" data-link="contact">Contact</a>
+    <button class="theme-btn" id="themeBtn" aria-label="Changer le mode jour/nuit" title="Mode jour / nuit">☀</button>
+  </div>
+</nav>
+
+<!-- ACCUEIL -->
+<main class="view active" id="accueil">
+  <section class="hero">
+    <p class="tag">$ hello_world</p>
+    <h1>Bienvenue dans <span>mon monde</span></h1>
+    <p class="lead">Moi c'est <strong>Ghofrane</strong> 💗</p>
+    <p class="scroll-hint">↓ fais défiler</p>
+  </section>
+
+  <div class="polaroids" id="polaroids">
+    <figure class="polaroid">
+      <div class="photo">[Photo 1]</div>
+      <figcaption class="caption">[légende]</figcaption>
+    </figure>
+    <figure class="polaroid">
+      <div class="photo">[Photo 2]</div>
+      <figcaption class="caption">[légende]</figcaption>
+    </figure>
+    <figure class="polaroid">
+      <div class="photo">[Photo 3]</div>
+      <figcaption class="caption">[légende]</figcaption>
+    </figure>
+    <figure class="polaroid">
+      <div class="photo">[Photo 4]</div>
+      <figcaption class="caption">[légende]</figcaption>
+    </figure>
+  </div>
+</main>
+
+<section class="view" id="formation">
+  <div class="container page">
+    <h1>Ma <span>formation</span></h1>
+    <p class="intro">Mon parcours après le bac.</p>
+    <div class="timeline">
+      <div class="item">
+        <div class="meta">[2024 - 2026]</div>
+        <h3>[Diplôme / Formation]</h3>
+        <p>[Établissement, ville] — [Spécialité, ce que tu as appris, projets marquants]</p>
+      </div>
+      <div class="item">
+        <div class="meta">[2022 - 2024]</div>
+        <h3>[Diplôme / Formation]</h3>
+        <p>[Établissement, ville] — [Détails]</p>
+      </div>
+      <div class="item">
+        <div class="meta">[Année]</div>
+        <h3>Baccalauréat [spécialité]</h3>
+        <p>[Lycée, ville]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="experiences">
+  <div class="container page">
+    <h1>Mes <span>expériences</span></h1>
+    <p class="intro">Mes expériences professionnelles et stages.</p>
+    <div class="timeline">
+      <div class="item">
+        <div class="meta">[2025 - 2026]</div>
+        <h3>[Intitulé du poste]</h3>
+        <p>[Entreprise, ville] — [Missions principales et résultats]</p>
+      </div>
+      <div class="item">
+        <div class="meta">[2024]</div>
+        <h3>[Stage / Poste]</h3>
+        <p>[Entreprise, ville] — [Ce que tu as appris et réalisé]</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="projets">
+  <div class="container page">
+    <h1>Mes <span>projets</span></h1>
+    <p class="intro">Quelques réalisations personnelles et scolaires.</p>
+    <div class="card-grid">
+      <article class="card">
+        <h3>[Nom du projet 1]</h3>
+        <p>[Description courte : le problème résolu et ce que tu as construit.]</p>
+        <div class="stack">React · Node.js</div>
+      </article>
+      <article class="card">
+        <h3>[Nom du projet 2]</h3>
+        <p>[Description courte et ton rôle.]</p>
+        <div class="stack">PHP · MySQL</div>
+      </article>
+      <article class="card">
+        <h3>[Nom du projet 3]</h3>
+        <p>[Description courte.]</p>
+        <div class="stack">HTML · CSS · JavaScript</div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="a-propos">
+  <div class="container page">
+    <h1>À propos <span>de moi</span></h1>
+    <p class="intro">Qui je suis, ce qui me fait avancer.</p>
+    <div class="about-text">
+      <p>[Présente-toi : ton parcours, ta personnalité, ce qui te passionne.]</p>
+      <p>[Tes hobbies, centres d'intérêt, ce que tu aimes faire en dehors du travail.]</p>
+      <p>[Ce que tu recherches aujourd'hui.]</p>
+    </div>
+  </div>
+</section>
+
+<section class="view" id="contact">
+  <div class="container page">
+    <h1>Me <span>contacter</span></h1>
+    <p class="intro">Une question, une opportunité, ou envie d'échanger ?</p>
+    <div class="contact-box">
+      <p>Écris-moi, je te répondrai rapidement.</p>
+      <a class="btn" href="mailto:[ton.email@exemple.fr]">[ton.email@exemple.fr]</a>
+    </div>
+  </div>
+</section>
+
+<footer>© 2026 Ghofrane · Fait avec du code et beaucoup de rose</footer>
+
+</body>
+</html>
+
+
+
+<!-- 
+  https://threejs.org/
+  https://motion.dev/
+-->
